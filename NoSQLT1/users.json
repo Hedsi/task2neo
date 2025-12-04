@@ -1,0 +1,5 @@
+{"_id":{"$oid":"68e83e21561f4414ad5491f4"},"email":"tolik.sv.2006@gmail.com","password":"200620062006","firstName":"Anatolii","lastName":"Svischenko","friends":[{"$oid":"68e840feb6d337de26c2ce41"}],"interests":[]}
+{"_id":{"$oid":"68e840feb6d337de26c2ce41"},"email":"tolik.sv.2025@gmail.com","password":"200620062006","firstName":"Anatolii","lastName":"Sviashchenko","friends":[],"interests":[]}
+{"_id":{"$oid":"68e844c62a9032a7469e3ba1"},"email":"tolik@example.com","password":"123","firstName":"Толік","lastName":"Іваненко","friends":[{"$oid":"68e844c62a9032a7469e3ba2"},{"$oid":"68e844c62a9032a7469e3ba3"}],"interests":["спорт","музика"]}
+{"_id":{"$oid":"68e844c62a9032a7469e3ba2"},"email":"maria@example.com","password":"123","firstName":"Марія","lastName":"Коваль","friends":[{"$oid":"68e844c62a9032a7469e3ba1"}],"interests":["подорожі","фотографія"]}
+{"_id":{"$oid":"68e844c62a9032a7469e3ba3"},"email":"andriy@example.com","password":"123","firstName":"Андрій","lastName":"Петренко","friends":[],"interests":["фільми","програмування"]}
